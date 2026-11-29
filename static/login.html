@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>登录 / 注册 · 裘韵皮草 FurMall</title>
+<link rel="stylesheet" href="/static/css/style.css">
+<link rel="icon" type="image/svg+xml" href="/img/favicon.svg">
+</head>
+<body>
+<div id="app-header"></div>
+
+<div class="auth-wrap">
+  <div class="auth-card">
+    <h2 id="authTitle">欢迎回来</h2>
+    <div class="sub" id="authSub">登录后即可加入购物车、下单与查看订单</div>
+
+    <div class="tabs-line" style="justify-content:center;margin-bottom:22px" id="authTabs">
+      <button data-t="login" class="on">登录</button>
+      <button data-t="register">注册</button>
+    </div>
+
+    <!-- 登录 -->
+    <form id="loginForm">
+      <div class="field"><label>用户名</label><input class="input" name="username" autocomplete="username" placeholder="请输入用户名"></div>
+      <div class="field"><label>密码</label><input class="input" name="password" type="password" autocomplete="current-password" placeholder="请输入密码"></div>
+      <button class="btn btn-lg btn-primary btn-block" type="submit">登 录</button>
+    </form>
+
+    <!-- 注册 -->
+    <form id="regForm" class="hide">
+      <div class="field"><label>用户名 *（3-20 位字母、数字、下划线或中文）</label><input class="input" name="username" placeholder="用于登录"></div>
+      <div class="field"><label>昵称 *</label><input class="input" name="nickname" placeholder="展示用昵称"></div>
+      <div class="form-grid">
+        <div class="field"><label>手机号</label><input class="input" name="phone" placeholder="选填"></div>
+        <div class="field"><label>邮箱</label><input class="input" name="email" placeholder="选填"></div>
+      </div>
+      <div class="field"><label>收货地址</label><input class="input" name="address" placeholder="选填，可在个人中心补充"></div>
+      <div class="field"><label>密码 *（至少 6 位）</label><input class="input" name="password" type="password" placeholder="请输入密码"></div>
+      <div class="field"><label>确认密码 *</label><input class="input" name="password2" type="password" placeholder="再次输入密码"></div>
+      <button class="btn btn-lg btn-primary btn-block" type="submit">注 册 并 登 录</button>
+    </form>
+
+    <div class="hint">
+      <b>演示账号</b><br>
+      普通会员：<code>vip_user</code> / <code>123456</code><br>
+      管理员：<code>admin</code> / <code>admin123</code>
+    </div>
+    <div class="switch"><a href="/products.html">暂不登录，先逛逛商品 →</a></div>
+  </div>
+</div>
+
+<div id="app-footer"></div>
+<script src="/static/js/common.js"></script>
+<script src="/static/js/auth.js"></script>
+</body>
+</html>

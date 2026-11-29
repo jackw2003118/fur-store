@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>新闻资讯 · 裘韵皮草 FurMall</title>
+<link rel="stylesheet" href="/static/css/style.css">
+<link rel="icon" type="image/svg+xml" href="/img/favicon.svg">
+</head>
+<body>
+<div id="app-header"></div>
+
+<div class="wrap page-head">
+  <div class="crumb"><a href="/">首页</a><span>/</span>新闻资讯</div>
+  <h1>皮草新闻资讯</h1>
+  <div class="d">行业趋势、保养课堂、消费指南与商城活动</div>
+</div>
+
+<div class="wrap" style="padding-bottom:50px">
+  <div class="toolbar">
+    <div class="tabs-line" id="tagBar" style="margin:0"></div>
+    <form id="newsSearch" style="display:flex;gap:9px">
+      <input class="input" style="width:230px" id="nkw" placeholder="搜索新闻标题或内容" value="">
+      <button class="btn btn-primary" type="submit">搜索</button>
+    </form>
+  </div>
+  <div class="news-grid" id="list" style="grid-template-columns:repeat(3,1fr)"></div>
+  <div id="pagerBox"></div>
+</div>
+
+<div id="app-footer"></div>
+<script src="/static/js/common.js"></script>
+<script src="/static/js/news.js"></script>
+</body>
+</html>

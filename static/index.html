@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>裘韵皮草 FurMall · 高端皮草零售</title>
+<link rel="stylesheet" href="/static/css/style.css">
+<link rel="icon" type="image/svg+xml" href="/img/favicon.svg">
+</head>
+<body>
+<div id="app-header"></div>
+
+<!-- ============ 首屏 ============ -->
+<section class="hero">
+  <div class="wrap">
+    <div>
+      <span class="eyebrow">Winter 2026 Collection</span>
+      <h1>这个冬天，<br>把<em>毛绒</em>穿得体面。</h1>
+      <p class="lead">精选北欧水貂、蓝狐毛、轻量羊羔毛三大原料体系，溯源可查。从万元级整貂大衣到百元级围巾配饰，都能在这里找到合适的那一件。</p>
+      <div class="cta">
+        <a class="btn btn-lg btn-white" href="/products.html">开始选购</a>
+        <a class="btn btn-lg btn-line" href="/ranking.html">查看销售排行</a>
+      </div>
+      <div class="metrics" id="heroMetrics"></div>
+    </div>
+    <div class="hero-cards" id="heroCards"></div>
+  </div>
+</section>
+
+<!-- ============ 分类 ============ -->
+<section class="section" style="padding-bottom:26px">
+  <div class="wrap">
+    <div class="section-head">
+      <div>
+        <span class="en">Categories</span>
+        <h2>按品类挑选</h2>
+        <div class="sub">从大衣、马甲到围巾帽子，覆盖冬季全身搭配</div>
+      </div>
+      <a class="more" href="/products.html">全部商品 →</a>
+    </div>
+    <div class="cat-strip" id="catStrip"></div>
+  </div>
+</section>
+
+<!-- ============ 推荐 ============ -->
+<section class="section" style="background:#fff;border-top:1px solid var(--line);border-bottom:1px solid var(--line)">
+  <div class="wrap">
+    <div class="section-head">
+      <div>
+        <span class="en">Recommended</span>
+        <h2>本月热门推荐</h2>
+        <div class="sub">依据近 30 天真实成交数据自动推荐，每日更新</div>
+      </div>
+      <a class="more" href="/ranking.html?period=month">查看完整榜单 →</a>
+    </div>
+    <div class="grid-prod" id="recGrid"></div>
+  </div>
+</section>
+
+<!-- ============ 排行 + 新品 ============ -->
+<section class="section">
+  <div class="wrap home-split" id="rankNews">
+    <div>
+      <div class="section-head">
+        <div>
+          <span class="en">Best Sellers</span>
+          <h2>销售排行榜</h2>
+        </div>
+        <div class="seg" id="rankSeg">
+          <button data-p="week">近 7 天</button>
+          <button data-p="month" class="on">近 30 天</button>
+          <button data-p="season">近 90 天</button>
+          <button data-p="all">累计</button>
+        </div>
+      </div>
+      <div class="rank-wrap" id="rankList" style="grid-template-columns:1fr"></div>
+      <div style="text-align:center;margin-top:22px">
+        <a class="btn btn-ghost" href="/ranking.html">查看完整排行榜</a>
+      </div>
+    </div>
+    <div>
+      <div class="section-head">
+        <div>
+          <span class="en">New Arrivals</span>
+          <h2>新品尝鲜</h2>
+        </div>
+      </div>
+      <div id="newList" style="display:flex;flex-direction:column;gap:12px"></div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ 新闻 ============ -->
+<section class="section" style="background:#fff;border-top:1px solid var(--line);border-bottom:1px solid var(--line)">
+  <div class="wrap">
+    <div class="section-head">
+      <div>
+        <span class="en">Journal</span>
+        <h2>皮草新闻资讯</h2>
+        <div class="sub">行业趋势、保养课堂与商城活动</div>
+      </div>
+      <a class="more" href="/news.html">全部资讯 →</a>
+    </div>
+    <div class="news-grid" id="newsGrid"></div>
+  </div>
+</section>
+
+<!-- ============ 服务承诺 ============ -->
+<section class="section">
+  <div class="wrap">
+    <div style="display:grid;grid-template-columns:repeat(4,1fr);gap:18px" id="promises"></div>
+  </div>
+</section>
+
+<div id="app-footer"></div>
+<script src="/static/js/common.js"></script>
+<script src="/static/js/home.js"></script>
+</body>
+</html>

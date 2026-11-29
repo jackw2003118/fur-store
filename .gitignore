@@ -1,0 +1,21 @@
+# 运行时数据与备份（含用户/订单数据，不入库）
+data/
+*.db
+*.db-journal
+*.sqlite
+*.bak
+
+# Python 缓存
+__pycache__/
+*.pyc
+*.pyo
+
+# 浏览器自动化 / 导出临时文件
+_edgeprofile/
+shots/
+*.log
+*.old
+
+# 系统文件
+.DS_Store
+Thumbs.db

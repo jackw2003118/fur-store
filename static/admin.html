@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>管理后台 · 裘韵皮草 FurMall</title>
+<link rel="stylesheet" href="/static/css/style.css">
+<link rel="icon" type="image/svg+xml" href="/img/favicon.svg">
+</head>
+<body>
+<div class="admin-shell" id="shell">
+  <aside class="admin-side">
+    <div class="brand">
+      <div style="display:flex;align-items:center;gap:10px">
+        <div style="width:36px;height:36px;border-radius:10px;background:linear-gradient(140deg,#7d4055,#471f2c);display:grid;place-items:center;color:#d9bd8c;font-family:var(--serif);font-size:18px">裘</div>
+        <div><div class="name" style="font-family:var(--serif);font-size:17px">裘韵皮草</div>
+          <div style="font-size:10px;letter-spacing:.28em;color:#b08d57">ADMIN</div></div>
+      </div>
+    </div>
+    <nav id="nav">
+      <div class="grp">经营概览</div>
+      <a data-tab="dash" class="on"><span class="ic">▤</span>数据看板</a>
+      <div class="grp">商品与订单</div>
+      <a data-tab="products"><span class="ic">❋</span>商品管理</a>
+      <a data-tab="categories"><span class="ic">❐</span>分类管理</a>
+      <a data-tab="orders"><span class="ic">☰</span>订单管理</a>
+      <a data-tab="refunds"><span class="ic">↩</span>退款处理</a>
+      <div class="grp">用户与内容</div>
+      <a data-tab="users"><span class="ic">☺</span>用户管理</a>
+      <a data-tab="reviews"><span class="ic">✎</span>评价管理</a>
+      <a data-tab="news"><span class="ic">❖</span>新闻管理</a>
+      <div class="grp">系统运维</div>
+      <a data-tab="backup"><span class="ic">⛁</span>备份与还原</a>
+      <a href="/"><span class="ic">⌂</span>返回前台</a>
+    </nav>
+  </aside>
+
+  <main class="admin-main">
+    <div class="admin-top">
+      <h1 id="tabTitle">数据看板</h1>
+      <div class="right">
+        <span id="clock"></span>
+        <div style="position:relative">
+          <div class="who" id="whoBtn"><img id="myAv" src="" alt=""><span id="myName"></span></div>
+          <div class="menu-pop hide" id="whoMenu">
+            <a href="/profile.html">个人中心</a>
+            <a href="/">返回前台</a>
+            <button id="logoutBtn">退出登录</button>
+          </div>
+        </div>
+      </div>
+    </div>
+    <div class="admin-body" id="body"><div class="skeleton" style="height:420px"></div></div>
+  </main>
+</div>
+
+<div id="toast"></div>
+<script src="/static/js/common.js"></script>
+<script src="/static/js/admin.js"></script>
+</body>
+</html>

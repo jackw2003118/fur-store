@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>我的订单 · 裘韵皮草 FurMall</title>
+<link rel="stylesheet" href="/static/css/style.css">
+<link rel="icon" type="image/svg+xml" href="/img/favicon.svg">
+</head>
+<body>
+<div id="app-header"></div>
+
+<div class="wrap page-head">
+  <div class="crumb"><a href="/">首页</a><span>/</span>我的订单</div>
+  <h1>我的订单</h1>
+  <div class="d">查看订单状态、确认收货、申请退款与发表评价</div>
+</div>
+
+<div class="wrap" style="padding-bottom:50px">
+  <div class="tabs-line" id="tabs">
+    <button data-s="all" class="on">全部订单</button>
+    <button data-s="pending">待付款</button>
+    <button data-s="paid">待发货</button>
+    <button data-s="shipped">待收货</button>
+    <button data-s="received">已完成</button>
+    <button data-s="refund">退款/售后</button>
+    <button data-s="closed">已关闭</button>
+  </div>
+  <div id="list"><div class="skeleton" style="height:320px"></div></div>
+</div>
+
+<div id="app-footer"></div>
+<script src="/static/js/common.js"></script>
+<script src="/static/js/orders.js"></script>
+</body>
+</html>

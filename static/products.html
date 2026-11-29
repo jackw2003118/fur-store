@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>全部商品 · 裘韵皮草 FurMall</title>
+<link rel="stylesheet" href="/static/css/style.css">
+<link rel="icon" type="image/svg+xml" href="/img/favicon.svg">
+</head>
+<body>
+<div id="app-header"></div>
+
+<div class="wrap page-head">
+  <div class="crumb" id="crumb"><a href="/">首页</a><span>/</span>全部商品</div>
+  <h1 id="pageTitle">全部商品</h1>
+  <div class="d" id="pageDesc">支持按分类、价格区间、材质、颜色筛选，也可直接搜索商品名称</div>
+</div>
+
+<div class="wrap" style="padding-bottom:40px">
+  <div class="layout">
+    <!-- 筛选 -->
+    <aside class="filter-card">
+      <h3>筛选条件</h3>
+      <div class="fgroup">
+        <div class="t">商品分类</div>
+        <div class="chips" id="fcCat"></div>
+      </div>
+      <div class="fgroup">
+        <div class="t">价格区间（元）</div>
+        <div class="range-row">
+          <input class="input" id="fMin" type="number" min="0" placeholder="最低">
+          <em>—</em>
+          <input class="input" id="fMax" type="number" min="0" placeholder="最高">
+        </div>
+        <div class="chips" style="margin-top:9px">
+          <button class="chip" data-range="0-1000">1000 以下</button>
+          <button class="chip" data-range="1000-3000">1000-3000</button>
+          <button class="chip" data-range="3000-10000">3000-1万</button>
+          <button class="chip" data-range="10000-9999999">1 万以上</button>
+        </div>
+      </div>
+      <div class="fgroup">
+        <div class="t">材质</div>
+        <div class="chips" id="fcMat"></div>
+      </div>
+      <div class="fgroup">
+        <div class="t">颜色</div>
+        <div class="chips" id="fcColor"></div>
+      </div>
+      <div class="fgroup" style="margin-bottom:0">
+        <label class="chips" style="display:flex;align-items:center;gap:8px;cursor:pointer">
+          <input type="checkbox" class="ck" id="fStock"> <span style="font-size:13px">仅看有货商品</span>
+        </label>
+      </div>
+      <div style="display:flex;gap:9px;margin-top:20px">
+        <button class="btn btn-primary btn-block" id="btnApply">应用筛选</button>
+        <button class="btn" id="btnReset">重置</button>
+      </div>
+    </aside>
+
+    <!-- 列表 -->
+    <main>
+      <div class="toolbar">
+        <div class="count">共 <b id="total">0</b> 件商品 <span id="kwTip"></span></div>
+        <div class="sortbar" id="sortBar">
+          <button data-s="default" class="on">综合</button>
+          <button data-s="sales">销量</button>
+          <button data-s="new">最新</button>
+          <button data-s="price_asc">价格 ↑</button>
+          <button data-s="price_desc">价格 ↓</button>
+          <button data-s="rating">评分</button>
+        </div>
+      </div>
+      <div class="grid-prod g3" id="list"></div>
+      <div id="pagerBox"></div>
+    </main>
+  </div>
+</div>
+
+<div id="app-footer"></div>
+<script src="/static/js/common.js"></script>
+<script src="/static/js/products.js"></script>
+</body>
+</html>

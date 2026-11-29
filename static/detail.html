@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>商品详情 · 裘韵皮草 FurMall</title>
+<link rel="stylesheet" href="/static/css/style.css">
+<link rel="icon" type="image/svg+xml" href="/img/favicon.svg">
+</head>
+<body>
+<div id="app-header"></div>
+
+<div class="wrap">
+  <div class="crumb" style="padding-top:24px" id="crumb"><a href="/">首页</a><span>/</span><a href="/products.html">全部商品</a></div>
+  <div id="detailBox">
+    <div class="detail">
+      <div class="gallery"><div class="skeleton" style="aspect-ratio:1/1"></div></div>
+      <div class="buy"><div class="skeleton" style="height:300px"></div></div>
+    </div>
+  </div>
+
+  <section class="section" style="padding-top:30px">
+    <div class="tabs" id="tabs">
+      <button data-t="desc" class="on">商品详情</button>
+      <button data-t="spec">规格参数</button>
+      <button data-t="review">用户评价 <span id="revCount"></span></button>
+    </div>
+    <div id="tabDesc" class="prose"></div>
+    <div id="tabSpec" class="hide">
+      <table class="tbl" style="max-width:620px"><tbody id="specTable"></tbody></table>
+    </div>
+    <div id="tabReview" class="hide">
+      <div id="reviewList"></div>
+    </div>
+  </section>
+
+  <section class="section" style="padding-top:0">
+    <div class="section-head"><div><span class="en">You May Also Like</span><h2>同类推荐</h2></div></div>
+    <div class="grid-prod" id="related"></div>
+  </section>
+</div>
+
+<div id="app-footer"></div>
+<script src="/static/js/common.js"></script>
+<script src="/static/js/detail.js"></script>
+</body>
+</html>
